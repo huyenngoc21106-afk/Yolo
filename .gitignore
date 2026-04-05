@@ -1,0 +1,7 @@
+venv/
+frames/
+labels/
+annotated_frames/
+*.mp4
+__pycache__/
+*.pyc

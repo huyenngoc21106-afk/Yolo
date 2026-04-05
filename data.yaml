@@ -1,0 +1,10 @@
+path: ./
+train: frames
+val: frames
+
+names:
+  0: person-acident
+  1: motorcycle_fallen
+  2: helmet
+  3: ruler
+  4: fallen_object
